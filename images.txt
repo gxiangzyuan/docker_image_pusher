@@ -1,1 +1,1 @@
-ghcr.io/goesbyhc/cn-scraper-mcp
+ghcr.io/niko1221/strata:0.2.7-cuda13
